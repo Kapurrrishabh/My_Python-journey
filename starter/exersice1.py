@@ -1,7 +1,7 @@
-#calculate the area of rectangle
-print("let's calculate area")
-len=int(input("enter the length"))
-br=int(input("enter the breath"))
-print(f"the length entered is: {len}m and the breath entered is: {br}m")
-area=len*br
-print(f"the area is:{area}m²")
+import requests
+import json
+
+url=f"http://api.weatherapi.com/v1/forecast.json?key=5261101ca9bc41a985175620252601&q=indore&days=1&aqi=no&alerts=no"
+response=requests.get(url)
+response_dic=json.loads(response.text)
+print(response_dic)

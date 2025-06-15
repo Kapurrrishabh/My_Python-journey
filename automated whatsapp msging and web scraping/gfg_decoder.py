@@ -10,7 +10,7 @@ import time
 USERNAME = "kapurrishab4n70"
 STORAGE_FILE = "gfg_progress.json"
 PROFILE_URL = f"https://www.geeksforgeeks.org/user/{USERNAME}/"
-WHATSAPP_NUMBER = "+919981414600"  # Replace with your WhatsApp number
+WHATSAPP_NUMBER = "+919302375354"  # Replace with your WhatsApp number
 
 def get_total_problems_solved():
     """Scrape GFG profile to get current total solved problems"""
